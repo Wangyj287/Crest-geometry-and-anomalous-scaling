@@ -1,0 +1,8 @@
+criterion,value,limit,pass
+initialMass,0,1e-13,1
+mean_m,0,1e-12,1
+negativePeakDensity,8.62465044253115e-15,2e-09,1
+negativeMass,5.04282953573757e-17,2e-11,1
+survivalIncrease,1.33226762955019e-15,5e-12,1
+massBalance,1.66078262253677e-12,5e-10,1
+gradientMassMismatch,0.000205220909005904,0.001,1

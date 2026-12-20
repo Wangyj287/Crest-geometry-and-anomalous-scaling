@@ -1,0 +1,13 @@
+calculation,maxAbsoluteDifference,tolerance,pass
+Brownian moments and renewal response,5.82867087928207e-16,1e-11,1
+Airy series components,4.88498130835069e-15,1e-11,1
+Brownian cell at a=32,1.97897254139434e-14,1e-10,1
+OU Volterra and crest means (h),3.5527136788005e-14,2e-10,1
+Conditional wait (h),1.08801856413265e-14,2e-10,1
+Static threshold sensitivity (h/m),7.105427357601e-15,1e-09,1
+Finite-amplitude intercept,1.66533453693773e-16,1e-10,1
+Cell prediction (h),1.99840144432528e-15,1e-09,1
+Moving-boundary analytic control (h),2.66453525910038e-15,5e-10,1
+Closed-form restricted means (h),2.66453525910038e-15,5e-10,1
+Moving-grid restricted means (h),0,5e-10,1
+Paired moving mean (h),0,5e-10,1
